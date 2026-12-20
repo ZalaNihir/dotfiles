@@ -119,7 +119,7 @@ export NVM_DIR="$HOME/.config/nvm"
 # >>> Codex installer >>>
 export PATH="/home/nihir/.local/bin:$PATH"
 # <<< Codex installer <<<
-. "$HOME/.cargo/env"
+# . "$HOME/.cargo/env"
 
 # bun
 export BUN_INSTALL="$HOME/.bun"
